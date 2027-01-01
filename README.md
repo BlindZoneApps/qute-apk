@@ -1,5 +1,5 @@
 # Qute Terminal Emulator
-[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/qute-apk/total.svg?color=blue?style=flat)](https://BlindZoneApps/qute-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/qute-apk??color=bluelabel=version)](https://BlindZoneApps/qute-apk/releases)
+[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/qute-apk/total.svg?color=blue&style=flat)](https://github.com/BlindZoneApps/qute-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/qute-apk?color=blue&label=version)](https://github.com/BlindZoneApps/qute-apk/releases)
 
 Terminal emulator - used to emulate a unix terminal and work on the command line on your smartphone.
 
@@ -16,18 +16,19 @@ Download Qute apk
 * Manage files with nnn and edit them with nano, vim, or emacs
 * Access to servers via ssh
 * Bash and ssh shell
-* Create your own list of teams
+* Create your own list of commands
 * Automatic completion
+* Tabs and sessions
 * Support for rooted devices
 
 ## Screenshots
 <table>
   <tr>
-    <td><img src="assets/screen1.png" alt="Qute ui interface"></td>
-    <td><img src="assets/screen2.png" alt="Linus shell app"></td>
-    <td><img src="assets/screen3.png" alt="Bash and sh files editor"></td>
-    <td><img src="assets/screen4.png" alt="AI shell prompts"></td>
-	</tr>
+    <td><img src="assets/screen1.png" alt="Qute - Android terminal"></td>
+    <td><img src="assets/screen2.png" alt="Command autocomplete"></td>
+    <td><img src="assets/screen3.png" alt="Bash script editor"></td>
+    <td><img src="assets/screen4.png" alt="Tabs and sessions"></td>
+  </tr>
 </table>
   
 ## Compatibility
